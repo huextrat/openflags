@@ -16,6 +16,8 @@ on:
 jobs:
   changeset-required:
     name: 📋 Changeset required
+    # Renovate pull requests carry no changeset: the next release picks their changes up.
+    if: github.event.pull_request.user.login != 'renovate[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: 📥 Checkout

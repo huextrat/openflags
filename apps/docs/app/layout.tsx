@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 import type { ReactNode } from "react"
-import { RootProvider } from "fumadocs-ui/provider/next"
 import { Analytics } from "@vercel/analytics/next"
 import { SpeedInsights } from "@vercel/speed-insights/next"
+import { RootProvider } from "fumadocs-ui/provider/next"
 
 import "./global.css"
 
